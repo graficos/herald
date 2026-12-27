@@ -1,0 +1,50 @@
+{
+  "name": "@graficos/herald",
+  "version": "0.1.0",
+  "description": "Domain-neutral snapshots, change feeds and feed renderers (RSS, Atom, JSON Feed 1.1).",
+  "homepage": "https://github.com/graficos/herald#readme",
+  "bugs": {
+    "url": "https://github.com/graficos/herald/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "Paul Melero",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/graficos/herald.git"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test",
+    "check": "vp check",
+    "prepublishOnly": "vp run build"
+  },
+  "dependencies": {
+    "feed": "6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  }
+}

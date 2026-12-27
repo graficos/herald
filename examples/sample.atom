@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://example.test/feed</id>
+    <title>Example change feed</title>
+    <updated>2026-12-20T10:00:00.000Z</updated>
+    <generator>herald</generator>
+    <link rel="alternate" href="https://example.test/"/>
+    <link rel="self" href="https://example.test/feed"/>
+    <subtitle>Fixture output for @graficos/herald</subtitle>
+    <rights>Example data (CC0-1.0) — CC0-1.0</rights>
+    <entry>
+        <title type="html"><![CDATA[Feature &lt;dialog&gt; is now ready]]></title>
+        <id>urn:herald:evt-2</id>
+        <link href="https://example.test/features/dialog"/>
+        <updated>2026-12-20T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A &amp; B &lt; C]]></summary>
+        <category label="ready"/>
+        <published>2026-12-20T10:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Older event]]></title>
+        <id>urn:herald:evt-1</id>
+        <link href="https://example.test/features/older"/>
+        <updated>2026-12-01T08:30:00.000Z</updated>
+        <published>2026-12-01T08:30:00.000Z</published>
+    </entry>
+</feed>

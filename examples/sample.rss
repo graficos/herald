@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Example change feed</title>
+        <link>https://example.test/</link>
+        <description>Fixture output for @graficos/herald</description>
+        <lastBuildDate>Sun, 20 Dec 2026 10:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>herald</generator>
+        <language>en</language>
+        <copyright>Example data (CC0-1.0) — CC0-1.0</copyright>
+        <atom:link href="https://example.test/feed" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Feature <dialog> is now ready]]></title>
+            <link>https://example.test/features/dialog</link>
+            <guid isPermaLink="false">evt-2</guid>
+            <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
+            <description><![CDATA[A & B < C]]></description>
+            <category>ready</category>
+        </item>
+        <item>
+            <title><![CDATA[Older event]]></title>
+            <link>https://example.test/features/older</link>
+            <guid isPermaLink="false">evt-1</guid>
+            <pubDate>Tue, 01 Dec 2026 08:30:00 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
