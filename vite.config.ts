@@ -11,7 +11,8 @@ export default defineConfig({
     dts: {
       generator: "tsrs",
     },
-    exports: true,
+    // exports/main/types are maintained in package.json with explicit types conditions.
+    exports: false,
   },
   lint: {
     ignorePatterns: ["examples/**"],

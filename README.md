@@ -9,6 +9,14 @@ Domain-neutral pieces for publishing changes as feeds:
 
 It knows nothing about browsers, policies or subscriptions. Domain packages produce items; herald renders and versions them.
 
+## Install
+
+```sh
+pnpm add @graficos/herald
+```
+
+ESM-only package with TypeScript declarations included. Runtime dependency: `feed`.
+
 ```ts
 import { renderFeed } from "@graficos/herald";
 
